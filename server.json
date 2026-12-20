@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.AIdevdoer/haftseentable",
+  "title": "Haft-Seen Table",
+  "description": "Nowruz and Haft-Seen facts: Sal Tahvil times, the seven Seens, kids' activities.",
+  "repository": { "url": "https://github.com/AIdevdoer/haftseentable-mcp", "source": "github" },
+  "websiteUrl": "https://haftseentable.com",
+  "version": "1.0.0",
+  "remotes": [ { "type": "streamable-http", "url": "https://mcp.haftseentable.com/mcp" } ]
+}
