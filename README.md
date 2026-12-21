@@ -1,9 +1,18 @@
 # Haft-Seen Table MCP server
 
+[![Haft-Seen Table MCP server](https://glama.ai/mcp/servers/AIdevdoer/haftseentable-mcp/badges/score.svg)](https://glama.ai/mcp/servers/AIdevdoer/haftseentable-mcp)
+
 A free, remote [Model Context Protocol](https://modelcontextprotocol.io) server that gives AI assistants accurate facts about **Nowruz** (Persian New Year) and the **Haft-Seen** table. No API key, no sign-up.
 
 - **Endpoint (Streamable HTTP):** `https://mcp.haftseentable.com/mcp`
 - **Website:** [haftseentable.com](https://haftseentable.com): a free [virtual Haft-Seen table](https://haftseentable.com/virtual-haft-seen-table) that families in different cities share online, opening sealed blessings together at Sal Tahvil.
+
+## Try it on Glama
+
+This server is listed on Glama: [glama.ai/mcp/servers/AIdevdoer/haftseentable-mcp](https://glama.ai/mcp/servers/AIdevdoer/haftseentable-mcp). There you can:
+
+- browse the server's tools and check its quality score
+- test the server online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything
 
 ## Tools
 
