@@ -59,6 +59,18 @@ It is a single-file Cloudflare Worker with no dependencies:
 npx wrangler deploy
 ```
 
+### Run locally over stdio
+
+The same tools also run as a local stdio server (Node 18+, no dependencies):
+
+```bash
+node src/stdio.js
+```
+
+```json
+{ "mcpServers": { "haftseentable": { "command": "node", "args": ["/path/to/haftseentable-mcp/src/stdio.js"] } } }
+```
+
 ## License
 
 MIT

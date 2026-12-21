@@ -292,3 +292,5 @@ export default {
     return res ? json(res) : new Response(null, { status: 202, headers: CORS });
   },
 };
+
+export { handle };
